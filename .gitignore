@@ -1,7 +1,19 @@
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# C++
+*.exe
+*.out
+*.o
+*.obj
+/ejercicio_2_qheap1/solucion
+
+# Entornos de desarrollo
 .idea/
 .vscode/
+
+# Sistema operativo
 .DS_Store

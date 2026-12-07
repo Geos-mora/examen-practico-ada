@@ -1,30 +1,51 @@
 # Examen práctico – Análisis y Diseño de Algoritmos
 
-Solución del ejercicio **Tree: Preorder Traversal** de HackerRank, implementada en Python 3.
+Universidad del Valle
 
-## Estructura
-- `ejercicio_1_preorder/solucion.py`: función para HackerRank.
-- `pruebas/probar_solucion.py`: pruebas locales.
-- `informe/complejidad_preorder.md`: análisis de complejidad.
+## Integrantes
 
-## Requisitos
-- Python 3.8 o superior.
-- No requiere paquetes externos.
+- Elbert Leandro Moreno Castillo – QHEAP1.
+- Geovanny – Tree: Preorder Traversal.
 
-## Ejecutar las pruebas
-Desde la carpeta raíz:
+## Descripción
 
-```bash
-python3 pruebas/probar_solucion.py
+Este repositorio contiene las soluciones de dos ejercicios de HackerRank correspondientes al segundo examen parcial de Análisis y Diseño de Algoritmos.
+
+Los ejercicios seleccionados permiten aplicar estructuras de datos como árboles binarios, montículos mínimos y tablas hash, junto con el análisis de complejidad computacional.
+
+## Ejercicios seleccionados
+
+| Ejercicio | Categoría | Lenguaje |
+|---|---|---|
+| Tree: Preorder Traversal | Trees | Python 3 |
+| QHEAP1 | Heap | C++17 |
+
+## Estructura del repositorio
+
+```text
+examen-practico-ada/
+├── ejercicio_1_preorder/
+│   └── solucion.py
+├── ejercicio_2_qheap1/
+│   └── solucion.cpp
+├── informe/
+│   ├── complejidad_preorder.md
+│   └── complejidad_qheap1.md
+├── pruebas/
+│   ├── probar_solucion.py
+│   └── probar_qheap1.py
+├── .gitignore
+└── README.md
 ```
 
-## Usar en HackerRank
-1. Abre **Tree: Preorder Traversal**.
-2. Selecciona **Python 3**.
-3. Copia el contenido de `ejercicio_1_preorder/solucion.py`.
-4. Pulsa **Run Code** y luego **Submit Code**.
+## Requisitos
 
-HackerRank proporciona la clase del nodo y la entrada. Por eso, `solucion.py` contiene únicamente la función solicitada.
+- Python 3.8 o superior.
+- Compilador g++ compatible con C++17.
+- Git (opcional, para clonar el repositorio).
+- No requiere paquetes externos.
 
-## Recorrido Preorder
-El orden es: raíz, subárbol izquierdo y subárbol derecho.
+## Clonar el repositorio
+
+```bash
+git clone https://github.com/Geos
